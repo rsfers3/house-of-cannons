@@ -20,9 +20,22 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
     <meta name="theme-color" content="#0b1024" />
+    <script>
+      // An upright tablet shows the layout of a phone, one and a half times as large.
+      (function () {
+        var m = document.querySelector('meta[name=viewport]'), plain = m.content, up = matchMedia('(orientation: portrait)')
+        function fit() {
+          var w = window.innerWidth, on = navigator.maxTouchPoints > 0 && matchMedia('(pointer: coarse)').matches && up.matches && w >= 700 && w <= 1100
+          window.grown = on ? 1.58 : 1
+          if (on) m.content = 'width=' + Math.round(w / 1.58) + ', user-scalable=no'
+        }
+        fit()
+        up.addEventListener('change', function () { m.content = plain; setTimeout(fit, 60) })
+      })()
+    </script>
     <style>html,body{overscroll-behavior:none;background:#0b1024;margin:0}</style>
-    <script type="module" crossorigin src="./assets/index-Cm8VYceo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DW_Av71j.css">
+    <script type="module" crossorigin src="./assets/index-zw6ENROl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DV2n0s_X.css">
   </head>
   <body>
     <div id="root"><div class="loading"><img src="./cannon.webp" alt=""><h1>House of Cannons</h1><p>Build your deck. Raise your towers. Hold the house.</p><div class="bar"><i id="boot" style="width: 12%"></i></div></div></div>

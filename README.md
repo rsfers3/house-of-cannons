@@ -1,5 +1,7 @@
 # House of Cannons
 
+[![House of Cannons: a hand of cards, a cannon and the house](share.jpg)](https://rsfers3.github.io/house-of-cannons/)
+
 A tower defense card game for phone and computer. Build a deck, load your cannons and hold the house.
 
 **Play it: https://rsfers3.github.io/house-of-cannons/**
